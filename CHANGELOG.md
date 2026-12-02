@@ -4,6 +4,7 @@
 - The mod now has its own config file handling, so **Cloth Config is no longer required**. Settings live in `config/coordsonscreen.json` and can be edited by hand; missing fields fall back to defaults and out-of-range values are clamped automatically.
 - **Cloth Config and ModMenu are now optional** — they're only needed for the in-game settings screen. Without them, the mod still loads and is fully configurable via the file.
 - If ModMenu is installed but Cloth Config isn't, the Configure button is simply hidden instead of erroring.
+- Build toolchain now pins the stable **Fabric Loom 1.16.3** instead of the moving `1.16-SNAPSHOT`, and dev/build dependencies are refreshed to **Fabric API 0.155.3+26.1.2** and **ModMenu 18.0.2** (stable, up from 18.0.0-beta.1). No feature changes.
 
 ## 1.1.1
 - Modded biomes now display a clean prettified name when the mod ships no translation key (e.g. `biome.mymod.crystal_forest` → "Crystal Forest"), and modded translations are honored when present.
