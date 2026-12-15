@@ -14,6 +14,7 @@
 - Build toolchain updated to **Fabric Loom 1.18.2** and **Gradle 9.8.0** (development only; no effect on the shipped jar). The 26.3 development client crashed on startup under Loom 1.17.13, so 26.3 needs the newer Loom.
 - Dev/build dependencies refreshed for the 26.3 target: **Fabric API 0.168.0+26.3**, **ModMenu 21.0.2**, **Cloth Config 26.3.161**, **Fabric Loader 0.20.1**, and the toolchain moved to **Fabric Loom 1.19.7** and **Gradle 9.9.3**. The mod still declares `fabricloader >=0.19.5`, so players on Loader 0.19.5 or newer can keep using it. No feature changes.
 - **Minecraft 26.4 build** (`mc26.4_1.2.0`): rebuilt against Minecraft 26.4 with Fabric Loader 0.20.1, Fabric API 0.169.4+26.4, Cloth Config 26.4.173, and ModMenu 22.0.0-rc.1. Same 1.2.0 feature set. Fabric API 26.4 removed the `DeltaTracker` parameter from `HudElement.extractRenderState`, so the HUD element was updated to the new signature; behavior is unchanged. The 26.4 build requires Minecraft 26.4 and does not load on other versions; use `mc26.3_1.2.0` for 26.3.
+- Build toolchain updated to **Gradle 9.9.4** (development only; no effect on the shipped jar).
 
 ## 1.1.1
 - Modded biomes now display a clean prettified name when the mod ships no translation key (e.g. `biome.mymod.crystal_forest` → "Crystal Forest"), and modded translations are honored when present.
